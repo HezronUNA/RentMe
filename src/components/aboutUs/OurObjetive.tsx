@@ -12,7 +12,7 @@ export default function OurObjetiveSection() {
         <div className="w-full md:w-1/2">
           <img
             src="https://i.ibb.co/PGrYyvVn/objetivo-1.jpg"
-            alt="Equipo Rent Me CR"
+            alt="Equipo DMR Rentals"
             loading="lazy"
             decoding="async"
             className="rounded-2xl w-full h-auto object-cover shadow-lg"

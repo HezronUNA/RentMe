@@ -205,11 +205,6 @@ export default function Footer() {
                       </a>
                     </li>
                     <li>
-                      <a href="#" className="text-white/60 hover:text-white transition-colors duration-200">
-                        Gmail
-                      </a>
-                    </li>
-                    <li>
                       <a
                         href={getHrefByPlatform("facebook")}
                         target="_blank"
@@ -292,7 +287,20 @@ export default function Footer() {
 
           <div className="mt-2 sm:mt-3 flex items-center justify-between text-white/40 text-xs">
             <div>© {currentYear} DMR Rentals</div>
-            <div className="text-white/30">Desarrollado por ChocoTec</div>
+            <div className="flex items-center gap-2 text-white/30">
+              <img
+                src="https://res.cloudinary.com/dmq5jbp3z/image/upload/c_crop,x_35,y_14,w_560,h_560/c_scale,w_96/f_auto,q_auto/v1798560389/bf27ce60-d441-4380-a493-4517adcff105.png"
+                alt="Logo CHC Studio"
+                width={28}
+                height={28}
+                loading="lazy"
+                decoding="async"
+                className="h-7 w-7 shrink-0 rounded-full bg-white object-cover"
+              />
+              <span>
+                Sitio desarrollado por <strong className="font-semibold text-white/60">CHC Studio</strong>
+              </span>
+            </div>
           </div>
         </div>
       </footer>

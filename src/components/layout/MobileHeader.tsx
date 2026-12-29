@@ -57,7 +57,7 @@ export default function MobileHeader({ nav, scrolled }: Props) {
         }`}>
           <div className="h-14 flex items-center justify-between">
             <Link to="/" aria-label="Ir al inicio" onClick={close}>
-              <img src={Logo} alt="Logo RentMe" className={`h-10 w-10 object-contain transition-all duration-300 ${
+              <img src={Logo} alt="Logo DMR Rentals" className={`h-10 w-10 object-contain transition-all duration-300 ${
                 transparent ? "brightness-0 invert" : ""
               }`} />
             </Link>
