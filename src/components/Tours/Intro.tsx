@@ -74,7 +74,7 @@ export default function Intro() {
 
             <div className="relative h-[420px] overflow-hidden rounded-[1.5rem]">
               <img
-                src="https://res.cloudinary.com/dmq5jbp3z/image/upload/v1779206453/photo-1526772662000-3f88f10405ff_dyto5x.avif"
+                src="https://res.cloudinary.com/dmq5jbp3z/image/upload/v1779663842/dji_fly_20240603_141814_222_1779297601679_photo_optimized_1_dvzyip.avif"
                 alt="Experiencias de tours en Costa Rica"
                 loading="lazy"
                 decoding="async"

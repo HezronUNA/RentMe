@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async'
 import { AccommodationsHero } from "./sections/hero/AccommodationsHero"
 import { AccommodationSearchBox } from "./sections/hero/components/AccommodationSearchBox"
 import { AccommodationsGrid } from "./components/component"
@@ -36,6 +37,19 @@ export default function AccommodationsPage() {
 
   return (
     <section>
+      <Helmet>
+        <title>Reserva Alojamientos en Costa Rica | DMR Rentals</title>
+        <meta name="description" content="Reserva tu alojamiento en Costa Rica: casas y apartamentos vacacionales completos. Busca por destino y número de huéspedes en DMR Rentals." />
+        <link rel="canonical" href="https://www.dmrrentalscr.com/alojamientos" />
+        <meta property="og:title" content="Reserva Alojamientos en Costa Rica | DMR Rentals" />
+        <meta property="og:description" content="Reserva tu alojamiento en Costa Rica: casas y apartamentos vacacionales completos. Busca por destino y número de huéspedes en DMR Rentals." />
+        <meta property="og:url" content="https://www.dmrrentalscr.com/alojamientos" />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Reserva Alojamientos en Costa Rica | DMR Rentals" />
+        <meta name="twitter:description" content="Reserva tu alojamiento en Costa Rica: casas y apartamentos vacacionales completos. Busca por destino y número de huéspedes en DMR Rentals." />
+      </Helmet>
+
       {/* Hero Section */}
       <AccommodationsHero onApplyFilters={handleApplyFilters} />
       

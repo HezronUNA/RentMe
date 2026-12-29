@@ -48,7 +48,7 @@ function AboutPreview() {
           {/* Right: image card — same style as category cards */}
           <article className="group relative overflow-hidden rounded-[1.5rem] bg-[#2f3a35] cursor-pointer shadow-[0_20px_60px_rgba(47,58,53,0.18)] transition-all duration-700 hover:-translate-y-1 hover:shadow-[0_28px_50px_rgba(47,58,53,0.22)]" style={{ minHeight: "22rem" }}>
             <img
-              src="https://officebanao.com/wp-content/uploads/2023/11/modern-black-conference-room-1024x682.webp"
+              src="https://res.cloudinary.com/dmq5jbp3z/image/upload/v1794938373/rentme/hospedajes/dfb3hnrjlngdifao0cdy.jpg"
               alt="Equipo de trabajo"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
               loading="lazy"
