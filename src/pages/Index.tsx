@@ -13,6 +13,7 @@ export default function HomePage() {
       style={{ transform: 'translateZ(0)', WebkitTransform: 'translateZ(0)' }}
     >
       <Helmet>
+        <title>DMR Rentals - Propiedades en Costa Rica</title>
         <meta name="description" content="Encuentra alojamientos vacacionales, propiedades en venta y opciones de alquiler en Costa Rica. Explora casas, apartamentos y villas con DMR Rentals." />
       </Helmet>
       <Hero />
