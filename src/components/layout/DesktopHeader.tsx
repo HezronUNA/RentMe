@@ -80,7 +80,7 @@ export default function DesktopHeader({ nav, scrolled }: Props) {
               <Link to="/" aria-label="Ir al inicio">
                 <img
                   src="https://res.cloudinary.com/dxrzwnjee/image/upload/v1778856029/yqzckajrawylryjuefi4.avif"
-                  alt="Logo RentME"
+                  alt="Logo DMR Rentals"
                   className={`object-contain transition-all duration-300 ${
                     transparent ? "h-11 w-11 brightness-0 invert" : "h-9 w-9"
                   }`}

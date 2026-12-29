@@ -48,14 +48,6 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "¿Qué es más barato, hoteles o moteles?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "En Costa Rica, los moteles suelen ser más económicos que los hoteles, pero es importante entender que los moteles en el país están diseñados principalmente para estancias cortas y usualmente se rentan por horas. Para estancias vacacionales, los hospedajes y hoteles ofrecen mejor relación calidad-precio y mayor comodidad."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "¿Cuáles son los mejores lugares para alojarse en Costa Rica?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -67,15 +59,7 @@ const faqSchema = {
       "name": "¿Qué hoteles y hospedajes me recomiendas en Costa Rica?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Para elegir hotel u hospedaje, conviene empezar por la zona. Recomendamos hospedajes vacacionales o casas de alquiler en zonas como Escazú, Santa Ana, La Fortuna, Manuel Antonio, Tamarindo y Puerto Viejo. Estas áreas ofrecen buena conexión con atracciones turísticas, servicios cercanos y opciones de hospedaje seguro. DMR Rentals ofrece excelentes opciones en las mejores ubicaciones del país."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Cuáles son los 10 mejores lugares para visitar en Costa Rica?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Los 10 lugares imperdibles de Costa Rica son: 1) Parque Nacional Manuel Antonio, 2) Volcán Arenal y La Fortuna, 3) Monteverde y sus bosques nubosos, 4) Tamarindo y sus playas, 5) Puerto Viejo y el Caribe Sur, 6) Parque Nacional Tortuguero, 7) Península de Papagayo, 8) Valle Central y San José, 9) Cahuita y su parque nacional, 10) Jacó y sus olas para surf."
+        "text": "Para elegir hotel u hospedaje, conviene empezar por la zona. Recomendamos hospedajes vacacionales o casas de alquiler en zonas como Escazú, Santa Ana, La Fortuna, Manuel Antonio, Tamarindo y Puerto Viejo. Estas áreas ofrecen buena conexión con atracciones turísticas, servicios cercanos y opciones de hospedaje seguro. Puedes revisar nuestros alojamientos disponibles por zona y número de huéspedes."
       }
     },
     {
@@ -91,7 +75,7 @@ const faqSchema = {
       "name": "¿Cuál es la zona más segura de Costa Rica para alojarse?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Las zonas más seguras para alojarse en Costa Rica incluyen Escazú, Santa Ana, Rohrmoser, Sabana Este y La Fortuna. Estas áreas cuentan con baja tasa de delincuencia, buena iluminación, vigilancia privada y servicios de calidad. DMR Rentals selecciona cuidadosamente sus propiedades en estas zonas seguras."
+        "text": "Las zonas más seguras para alojarse en Costa Rica incluyen Escazú, Santa Ana, Rohrmoser, Sabana Este y La Fortuna. Estas áreas cuentan con baja tasa de delincuencia, buena iluminación, vigilancia privada y servicios de calidad. Puedes revisar nuestros alojamientos disponibles por zona y número de huéspedes."
       }
     },
     {
@@ -115,7 +99,7 @@ const faqSchema = {
       "name": "¿Cuál es el cantón más seguro de Costa Rica?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Según estadísticas oficiales, Escazú es considerado uno de los cantones más seguros de Costa Rica, junto con Santa Ana, Curridabat y Belén. Estos cantones del Valle Central tienen índices de criminalidad significativamente más bajos que el promedio nacional y cuentan con excelente infraestructura."
+        "text": "Escazú, Santa Ana y Curridabat suelen mencionarse entre las zonas con menor percepción de inseguridad en el Valle Central. La situación puede variar de un barrio a otro, así que conviene revisar la ubicación exacta antes de reservar. Escazú y Santa Ana son zonas del Valle Central muy frecuentadas por residentes y turistas, con restaurantes, centros comerciales y servicios cercanos, además de buena conexión con el resto del país."
       }
     },
     {
@@ -124,14 +108,6 @@ const faqSchema = {
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No existe una ciudad designada oficialmente como la más segura, pero Escazú y Santa Ana son consideradas las áreas urbanas más seguras para vivir y visitar en Costa Rica. También La Fortuna destaca como un pueblo turístico extremadamente seguro para los visitantes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Qué significa que un hotel diga adults only?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Adults Only significa que el hotel o resort solo admite huéspedes mayores de 18 años. Estos establecimientos están diseñados para ofrecer una experiencia sin niños, con ambientes más tranquilos, servicios enfocados en adultos como bares, spas, y áreas de relajación exclusivas. Son ideales para parejas o viajeros que buscan tranquilidad."
       }
     }
   ]
@@ -143,17 +119,14 @@ const sections = [
   { id: 'mas-barato-hotel-hostal', label: '¿Qué es más barato, un hotel o un hostal?' },
   { id: 'mas-caro-hotel-hostal', label: '¿Qué es más caro, un hotel o un hostal?' },
   { id: 'que-incluye-hospedaje', label: '¿Qué incluye un hospedaje?' },
-  { id: 'mas-barato-hoteles-moteles', label: '¿Qué es más barato, hoteles o moteles?' },
   { id: 'mejores-lugares-alojarse', label: '¿Cuáles son los mejores lugares para alojarse en Costa Rica?' },
   { id: 'donde-recomienda-hospedarse', label: '¿Qué hoteles y hospedajes me recomiendas en Costa Rica?' },
-  { id: '10-mejores-lugares-visitar', label: '¿Cuáles son los 10 mejores lugares para visitar en Costa Rica?' },
   { id: 'donde-ir-primera-vez', label: '¿Dónde ir a Costa Rica por primera vez?' },
   { id: 'zona-mas-segura-alojarse', label: '¿Cuál es la zona más segura de Costa Rica para alojarse?' },
   { id: 'zonas-mas-seguras', label: '¿Cuáles son las zonas más seguras de Costa Rica?' },
   { id: 'parte-mas-segura', label: '¿Qué parte de Costa Rica es la más segura?' },
   { id: 'canton-mas-seguro', label: '¿Cuál es el cantón más seguro de Costa Rica?' },
   { id: 'ciudad-mas-segura', label: '¿Cuál es la ciudad más segura de Costa Rica?' },
-  { id: 'adults-only-significado', label: '¿Qué significa que un hotel diga adults only?' },
 ]
 
 const contentSections = [
@@ -170,9 +143,9 @@ const contentSections = [
     id: 'alojamiento-mas-economico',
     title: '¿Cuál es la forma de alojamiento más económica?',
     paragraphs: [
-      'La forma de alojamiento más económica en Costa Rica depende del tipo de viajero que seas. Para familias o grupos, los hospedajes vacacionales son la opción más rentable, ya que permits dividir el costo entre varias personas y ahorrar significativamente en alimentación al contar con cocina equipada.',
+      'La forma de alojamiento más económica en Costa Rica depende del tipo de viajero que seas. Para familias o grupos, los hospedajes vacacionales son la opción más rentable, ya que permite dividir el costo entre varias personas y ahorrar significativamente en alimentación al contar con cocina equipada.',
       'Para viajeros solitarios, los hostales con habitaciones compartidas (dormitorios) son la alternativa más barata, con precios desde $15 por noche. Sin embargo, sacrificas privacidad y comodidad. Los hospedajes privados ofrecen el mejor equilibrio entre costo y calidad para la mayoría de los viajeros.',
-      'En DMR Rentals encontrarás hospedajes con excelente relación calidad-precio en las mejores ubicaciones de Costa Rica, ideales tanto para viajeros solitarios como para familias que buscan maximizar su presupuesto sin renunciar a la comodidad.',
+      'En DMR Rentals puedes revisar los alojamientos disponibles por zona y número de huéspedes, y comparar opciones según tu presupuesto.',
     ],
   },
   {
@@ -190,7 +163,7 @@ const contentSections = [
     paragraphs: [
       'Los hoteles son considerablemente más caros que los hostales. Un hotel de gama media en Costa Rica cuesta entre $80 y $150 por noche, mientras que los hoteles de lujo pueden superar los $300. En contraste, un hostal privado ronda los $30-$60, y un dormitorio compartido cuesta apenas $15-$25.',
       'El precio más alto de los hoteles se debe a los servicios incluidos: personal permanente, restaurante, limpieza, mantenimiento de áreas comunes y amenidades como piscina, spa o gimnasio. Los hostales minimizan estos costos ofreciendo una experiencia más básica pero funcional.',
-      'Para quienes buscan el punto medio, los hospedajes vacacionales de DMR Rentals ofrecen la privacidad y comodidad de un hotel a precios más accesibles, especialmente para estancias prolongadas o viajes en grupo.',
+      'Para quienes buscan el punto medio, los hospedajes vacacionales ofrecen privacidad y espacio, y pueden convenir en estancias prolongadas o viajes en grupo. En DMR Rentals puedes revisar los alojamientos disponibles y sus precios.',
     ],
   },
   {
@@ -203,19 +176,10 @@ const contentSections = [
     ],
   },
   {
-    id: 'mas-barato-hoteles-moteles',
-    title: '¿Qué es más barato, hoteles o moteles?',
-    paragraphs: [
-      'En Costa Rica, los moteles suelen ser más económicos que los hoteles, pero es importante entender su naturaleza. Los moteles en el país están diseñados principalmente para estancias cortas y se rentan por horas (2-4 horas típicamente), con tarifas que oscilan entre $15 y $40.',
-      'Para estancias vacacionales de varios días, los moteles no son la opción más recomendable, ya que no están diseñados para pernoctar cómodamente ni ofrecen servicios turísticos. Los hoteles y hospedajes vacacionales son mucho más adecuados para turistas.',
-      'La mejor relación calidad-precio para vacaciones en Costa Rica la encuentras en los hospedajes vacacionales de DMR Rentals, que ofrecen tarifas competitivas con todas las comodidades del hogar.',
-    ],
-  },
-  {
     id: 'mejores-lugares-alojarse',
     title: '¿Cuáles son los mejores lugares para alojarse en Costa Rica?',
     paragraphs: [
-      'Costa Rica ofrece una gran diversidad de destinos, cada uno con su propio encanto. Para los amantes de la playa, Guanacaste (Tamarindo, Papagayo, Samara) y Puntarenas (Manuel Antonio, Jacó) tienen las mejores opciones. Para naturaleza y aventura, La Fortuna y Monteverde son imperdibles.',
+      'Costa Rica ofrece una gran diversidad de destinos, cada uno con su propio encanto. Para los amantes de la playa, Guanacaste (Tamarindo, Papagayo, Sámara) y Puntarenas (Manuel Antonio, Jacó) tienen las mejores opciones. Para naturaleza y aventura, La Fortuna y Monteverde son imperdibles.',
       'En el Valle Central, San José, Escazú y Santa Ana ofrecen hospedajes con excelente conectividad, cerca de restaurantes, centros comerciales y servicios. Para una experiencia caribeña única, Puerto Viejo y Cahuita en Limón son destinos obligados.',
       'Cada región tiene su personalidad: el Pacífico Norte es más seco y playero, el Pacífico Central combina playa con bosque, el Caribe ofrece ambiente relajado y cultura afrocaribeña, y la zona norte destaca por sus volcanes y aguas termales.',
     ],
@@ -226,16 +190,7 @@ const contentSections = [
     paragraphs: [
       'Para elegir entre hoteles y hospedajes en Costa Rica, conviene empezar por zonas que combinen seguridad, conectividad y acceso a atracciones turísticas. Escazú y Santa Ana son ideales para quienes buscan tranquilidad cerca de San José. La Fortuna y Manuel Antonio son perfectos para los amantes de la naturaleza.',
       'Tamarindo y Jacó son excelentes para quienes buscan playa, surf y vida nocturna. Puerto Viejo ofrece una experiencia caribeña auténtica. Para los que viajan por negocios, las zonas de Sabana y Rohrmoser en San José son las mejores opciones.',
-      'DMR Rentals selecciona cuidadosamente cada propiedad en estas ubicaciones privilegiadas, garantizando hospedajes seguros, cómodos y bien ubicados para que disfrutes al máximo tu estadía en Costa Rica.',
-    ],
-  },
-  {
-    id: '10-mejores-lugares-visitar',
-    title: '¿Cuáles son los 10 mejores lugares para visitar en Costa Rica?',
-    paragraphs: [
-      'Costa Rica es un paraíso natural con innumerables destinos. Estos son los 10 lugares que no puedes perderte: Parque Nacional Manuel Antonio, con sus playas de arena blanca y biodiversidad única; el Volcán Arenal y La Fortuna, con aguas termales y senderismo; Monteverde y su increíble bosque nuboso.',
-      'Tamarindo, el destino de surf más famoso del Pacífico; Puerto Viejo y el Caribe Sur, con su ambiente relajado y playas de ensueño; el Parque Nacional Tortuguero, ideal para observar tortugas marinas y vida silvestre; y la Península de Papagayo, con sus lujosos resorts y playas vírgenes.',
-      'Completan la lista: el Valle Central y San José, corazón cultural del país; Cahuita y su parque nacional marino; y Jacó, conocido por sus olas perfectas para surf y su vibrante vida nocturna. Cada destino ofrece experiencias únicas que hacen de Costa Rica un país extraordinario.',
+      'Puedes revisar nuestros alojamientos disponibles por zona y número de huéspedes.',
     ],
   },
   {
@@ -244,7 +199,7 @@ const contentSections = [
     paragraphs: [
       'Para quienes visitan Costa Rica por primera vez, la ruta recomendada combina ciudad, naturaleza y playa. Comienza en el Valle Central, alojándote en Escazú o Santa Ana para aclimatarte y conocer San José. Luego dirígete a La Fortuna para experimentar el volcán Arenal, aguas termales y canopy.',
       'Continúa hacia Monteverde para explorar el bosque nuboso con puentes colgantes y tirolesa. Finalmente, relájate en las playas de Guanacaste (Tamarindo o Papagayo) o Manuel Antonio, donde podrás disfrutar del Pacífico y su increíble biodiversidad.',
-      'Esta ruta te dará una muestra completa de lo que Costa Rica ofrece: cultura, aventura, naturaleza y playa. DMR Rentals tiene hospedajes en cada uno de estos destinos para hacer tu viaje inolvidable.',
+      'Esta ruta te dará una muestra completa de lo que Costa Rica ofrece: cultura, aventura, naturaleza y playa. En DMR Rentals puedes consultar qué alojamientos hay disponibles en las zonas de tu ruta.',
     ],
   },
   {
@@ -253,7 +208,7 @@ const contentSections = [
     paragraphs: [
       'Las zonas más seguras para alojarse en Costa Rica son Escazú, Santa Ana, Rohrmoser y Sabana Este en el Valle Central. Estas áreas cuentan con bajos índices de criminalidad, vigilancia privada, buena iluminación y servicios de calidad. Son las preferidas por familias y ejecutivos.',
       'En las zonas turísticas, La Fortuna, Manuel Antonio y Tamarindo son muy seguras gracias a la constante presencia de turistas y la inversión en seguridad. Puerto Viejo y Nosara también son considerados seguros para los visitantes.',
-      'DMR Rentals selecciona exclusivamente propiedades en estas zonas seguras, garantizando tranquilidad y comodidad durante tu estadía en Costa Rica.',
+      'Puedes revisar nuestros alojamientos disponibles por zona y número de huéspedes.',
     ],
   },
   {
@@ -261,7 +216,7 @@ const contentSections = [
     title: '¿Cuáles son las zonas más seguras de Costa Rica?',
     paragraphs: [
       'Las zonas más seguras de Costa Rica para vivir y visitar incluyen: Escazú, con sus exclusivos centros comerciales y residenciales; Santa Ana, conocida por sus urbanizaciones cerradas; Curridabat, con excelente infraestructura; y Rohrmoser, un barrio tradicional de San José.',
-      'En las provincias, La Fortuna destaca como el destino turístico más seguro del país. Manuel Antonio y Tamarindo tienen zonas turológicas muy seguras. Nosara, en Guanacaste, es famosa por su ambiente tranquilo y seguro. Belén y San Rafael de Heredia también son cantones con baja criminalidad.',
+      'En las provincias, La Fortuna destaca como el destino turístico más seguro del país. Manuel Antonio y Tamarindo tienen zonas turísticas muy seguras. Nosara, en Guanacaste, es famosa por su ambiente tranquilo y seguro. Belén y San Rafael de Heredia también son cantones con baja criminalidad.',
       'Estas zonas comparten características como buena iluminación, presencia de seguridad privada, servicios de calidad y comunidades organizadas que las convierten en las mejores opciones para turistas y residentes.',
     ],
   },
@@ -271,16 +226,15 @@ const contentSections = [
     paragraphs: [
       'La región más segura de Costa Rica para turistas es el Valle Central, específicamente los cantones de Escazú, Santa Ana y Curridabat. Esta zona concentra la mejor infraestructura del país, servicios de calidad y los índices de seguridad más favorables.',
       'Para turistas, las zonas turísticas consolidadas como La Fortuna, Manuel Antonio y Tamarindo ofrecen niveles de seguridad comparables a los del Valle Central, gracias a la vigilancia constante y la actividad turística que genera entornos vigilados y cuidados.',
-      'La clave para una estadía segura es elegir bien el alojamiento y la ubicación. DMR Rentals verifica cada propiedad y su entorno para asegurar que cumplan con los más altos estándares de seguridad.',
+      'La clave para una estadía segura es elegir bien el alojamiento y la ubicación. Antes de reservar, revisa la zona y los detalles de cada alojamiento.',
     ],
   },
   {
     id: 'canton-mas-seguro',
     title: '¿Cuál es el cantón más seguro de Costa Rica?',
     paragraphs: [
-      'Según los datos del Organismo de Investigación Judicial (OIJ) y el Observatorio de Seguridad Ciudadana, los cantones de Escazú, Santa Ana, Curridabat y Belén son considerados los más seguros de Costa Rica. Estos cantones del Valle Central tienen tasas de criminalidad significativamente menores al promedio nacional.',
-      'Escazú lidera frecuentemente las listas de seguridad, con una combinación de inversión privada en seguridad, presencia policial y comunidades organizadas. Santa Ana le sigue de cerca con sus urbanizaciones cerradas y vigilancia constante.',
-      'Para los turistas, alojarse en estos cantones garantiza una experiencia tranquila, con acceso a los mejores restaurantes, centros comerciales y servicios, además de una excelente conectividad con el resto del país.',
+      'Escazú, Santa Ana y Curridabat suelen mencionarse entre las zonas con menor percepción de inseguridad en el Valle Central. La situación puede variar de un barrio a otro, así que conviene revisar la ubicación exacta antes de reservar.',
+      'Escazú y Santa Ana son zonas del Valle Central muy frecuentadas por residentes y turistas, con restaurantes, centros comerciales y servicios cercanos, además de buena conexión con el resto del país.',
     ],
   },
   {
@@ -289,16 +243,7 @@ const contentSections = [
     paragraphs: [
       'Si bien no existe una designación oficial única, Escazú y Santa Ana son ampliamente reconocidas como las ciudades más seguras de Costa Rica. Estas áreas del Gran Área Metropolitana combinan baja criminalidad con excelente calidad de vida y servicios.',
       'La Fortuna, aunque es un pueblo y no una ciudad grande, es considerada el destino turístico más seguro del país. Su economía basada en el turismo sostenible ha creado un entorno donde la seguridad es prioridad para todos los actores locales.',
-      'Para los viajeros, la seguridad depende en gran medida de la ubicación del alojamiento. DMR Rentals garantiza propiedades en las zonas más seguras, permitiéndote disfrutar Costa Rica con total tranquilidad.',
-    ],
-  },
-  {
-    id: 'adults-only-significado',
-    title: '¿Qué significa que un hotel diga adults only?',
-    paragraphs: [
-      'Adults Only es una clasificación hotelera que indica que el establecimiento solo acepta huéspedes mayores de 18 años. Estos hoteles están diseñados para ofrecer una experiencia libre de niños, con ambientes más tranquilos y sofisticados enfocados en adultos.',
-      'Los hoteles adults only suelen incluir servicios como bares, spas, piscinas exclusivas para adultos, áreas de relajación, restaurantes gourmet y actividades como catas de vino o clases de cocina. Son ideales para lunas de miel, escapadas románticas o viajes de relajación.',
-      'En Costa Rica, varios resorts en Guanacaste y Manuel Antonio ofrecen esta modalidad. Sin embargo, para quienes viajan en familia, los hospedajes vacacionales de DMR Rentals son la mejor alternativa, ofreciendo espacio y libertad para todos.',
+      'Para los viajeros, la seguridad depende en gran medida de la ubicación del alojamiento. Puedes revisar nuestros alojamientos disponibles por zona y número de huéspedes.',
     ],
   },
 ]
@@ -441,7 +386,7 @@ export default function GuiaAlojamientosCostaRicaPage() {
                   Encuentra tu alojamiento ideal en Costa Rica
                 </h2>
                 <p className="text-white/80 max-w-lg mx-auto mb-8 text-base leading-relaxed">
-                  Explora nuestra selección de hospedajes en las mejores ubicaciones del país.
+                  Explora nuestra selección de hospedajes en Costa Rica.
                   Casas y apartamentos completos con todo lo necesario para unas vacaciones perfectas.
                 </p>
                 <Link
