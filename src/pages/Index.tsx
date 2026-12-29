@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async'
 import Hero from "@/components/home/Hero";
 import AboutPreview from "@/components/home/AboutPreview";
 import Accomodations from "@/components/home/Accomodations";
@@ -11,6 +12,9 @@ export default function HomePage() {
       className="flex flex-col justify-center gap-6"
       style={{ transform: 'translateZ(0)', WebkitTransform: 'translateZ(0)' }}
     >
+      <Helmet>
+        <meta name="description" content="Encuentra alojamientos vacacionales, propiedades en venta y opciones de alquiler en Costa Rica. Explora casas, apartamentos y villas con DMR Rentals." />
+      </Helmet>
       <Hero />
       <AboutPreview />
       <Accomodations />
